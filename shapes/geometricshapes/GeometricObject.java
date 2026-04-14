@@ -7,17 +7,17 @@ public class GeometricObject {
 
 private String color;
 private boolean filled;
-private Date dateCreated;
+private Date dateCreated = new Date();
 
 public GeometricObject() {
     this.color = "white";
     this.filled = false;
-    this.dateCreated = new Date();
+ 
  }
 public GeometricObject(String userColor, boolean userFilled) {
  this.color = userColor;
  this.filled = userFilled;
- this.dateCreated = new Date();
+ 
  }
 
 public String getColor() {
