@@ -21,5 +21,7 @@ public class Test {
    System.out.println("\nA rectangle " + s.toString());
    System.out.println("The area is " + s.getArea());
    System.out.println("The perimeter is "+ s.getPerimeter());
+  
+
  }
 }

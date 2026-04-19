@@ -1,0 +1,24 @@
+package exercise.faculty;
+
+public class Faculty extends Employee {
+    private String officeHours;
+    private String rank;
+
+    public Faculty() {
+        super();
+    }
+
+    public Faculty(String name, String address, String phoneNumber, String emailAddress, String office, double salary, String officeHours, String rank) {
+        super(name, address, phoneNumber, emailAddress, office, salary);
+        this.officeHours = officeHours;
+        this.rank = rank;
+    }
+
+    public String getOfficeHours() { return officeHours; }
+    public String getRank() { return rank; }
+
+    @Override
+    public String toString() {
+        return "Faculty: " + getName();
+    }
+}

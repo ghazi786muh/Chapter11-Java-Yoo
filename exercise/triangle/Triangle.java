@@ -26,7 +26,13 @@ public class Triangle extends GeometricObject {
         this.side1 = side1;
         this.side2 = side2;
         this.side3 = side3;
-    } 
+    }
+    
+    public void setSides(double side1, double side2, double side3) {
+        this.side1 = side1;
+        this.side2 = side2;
+        this.side3 = side3;
+    }
 
     public double getSide1() {
         return this.side1;
@@ -51,7 +57,7 @@ public class Triangle extends GeometricObject {
     }
     @Override
     public String toString() {
-       return "Triangle Side1: " +this.side1+"\n Side2: "+this.side2+" \n Side3: "+this.side3;
+       return super.toString() + "\n" + "Triangle Side1: " + this.side1 + "\n Side2: " + this.side2 + " \n Side3: " + this.side3;
     }
 
 }
